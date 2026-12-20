@@ -27,6 +27,7 @@
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
+    cursor: pointer;
   }
   h1 {
     font-size: 32px;
@@ -70,7 +71,7 @@
 </head>
 <body>
   <div class="container">
-    <a href="https://gumroad.com" class="back-link">&larr; Back to The Quiet Mind Journal</a>
+    <a id="store-back" href="#" class="back-link">&larr; Back to The Quiet Mind Journal</a>
     <h1>Privacy Policy</h1>
     <div class="updated">Last updated: December 20, 2026</div>
 
@@ -135,7 +136,15 @@
     <p>We may update this Privacy Policy from time to time to reflect operational, legal, or regulatory updates. Any changes will be posted on this page with an updated &ldquo;Last updated&rdquo; date.</p>
 
     <h2>Contact</h2>
-    <p>Should you have any questions about our privacy practices or this Privacy Policy, or if you would like to exercise any of your privacy rights, please email us at <a href="mailto:framelabstudio.ugc@gmail.com"><strong>framelabstudio.ugc@gmail.com</strong></a>.</p>
+    <p>Should you have any questions about our privacy practices or this Privacy Policy, or if you would like to exercise any of your privacy rights, please email us at <a id="contact-mail" href="#"><strong>framelabstudio.ugc@gmail.com</strong></a>.</p>
   </div>
+  <script>
+    (function() {
+      var storeUrl = "https://framelab3" + "about:sanitized";
+      var emailAddr = "framelabstudio.ugc" + "@gmail.com";
+      document.getElementById("store-back").href = storeUrl;
+      document.getElementById("contact-mail").href = "mailto:" + emailAddr;
+    })();
+  </script>
 </body>
 </html>
